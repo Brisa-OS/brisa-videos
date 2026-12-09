@@ -1,0 +1,11 @@
+config BR2_PACKAGE_VIDEOS
+	bool "videos"
+	depends on BR2_PACKAGE_XORG7
+	select BR2_PACKAGE_XLIB_LIBX11
+	select BR2_PACKAGE_CAIRO
+	select BR2_PACKAGE_GSTREAMER1
+	select BR2_PACKAGE_GST1_PLUGINS_BASE
+	select BR2_PACKAGE_GST1_PLUGINS_BASE_PLUGIN_APP
+	depends on BR2_PACKAGE_HAS_LIBEGL && BR2_PACKAGE_HAS_LIBGLES
+	help
+	  Player de vídeo touch com decodificação no VPU (cedrus/v4l2codecs) e saída pela GPU. Vai pela loja.
