@@ -1,3 +1,5 @@
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 # Brisa Vídeos
 
 Lista e reprodução de vídeos.
@@ -8,8 +10,10 @@ sincronizada a cada publicação, para quem quer estudar ou reaproveitar só est
 
 ## Hardware
 
-O Brisa OS foi feito para **um aparelho específico**. Em outro hardware não funciona sem adaptação (DTS, U-Boot,
-drivers e calibração do touch são deste tablet).
+O Brisa OS foi feito e testado em **um aparelho específico**. Em outro hardware precisa de adaptação (DTS, U-Boot,
+drivers e calibração do touch são deste tablet), mas a interface, a loja e os apps independem dele: veja
+[quais tablets têm mais chance](https://github.com/Brisa-OS/brisa-os/blob/main/docs/15-compatibilidade.md) e
+[como portar](https://github.com/Brisa-OS/brisa-os/blob/main/docs/16-portar-para-outra-placa.md).
 
 | Item | Peça |
 |---|---|
